@@ -1,7 +1,8 @@
 [submodule "robot/lerobot-humanoid-model"]
 	path = robot/lerobot-humanoid-model
-	url = git@github.com:Virgileboat/lerobot-humanoid-model.git
+	url = https://github.com/huggingface/lerobot-humanoid-model.git
+	branch = main
 [submodule "lerobot"]
 	path = lerobot
-	url = git@github.com:huggingface/lerobot.git
-	branch = feat/clean-can-bus
+	url = https://github.com/huggingface/lerobot.git
+	branch = main

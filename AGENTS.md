@@ -2,10 +2,9 @@
 
 ## Remote Reference
 
-- Remote repository: <https://github.com/Virgileboat/lerobot-humanoid-runtime>
-- Repository main branch: <https://github.com/Virgileboat/lerobot-humanoid-runtime/tree/main>
-- Current tracked upstream branch: `origin/robot_pi_bundle_lerobot_submodule_test`
-- Current working branch URL: <https://github.com/Virgileboat/lerobot-humanoid-runtime/tree/robot_pi_bundle_lerobot_submodule_test>
+- Remote repository: <https://github.com/huggingface/lerobot-humanoid-runtime>
+- Default branch: <https://github.com/huggingface/lerobot-humanoid-runtime/tree/main>
+- Current tracked upstream branch: `origin/main`
 
 ## Full Project Context
 

@@ -35,7 +35,7 @@ _SB_MJCF_SCENE_PATH = (
     _ROBOT_DIR
     / "lerobot-humanoid-model"
     / "models"
-    / "bipedal_plateform_no_arms"
+    / "bipedal_platform_no_arms"
     / "mjcf"
     / "scene.xml"
 )
