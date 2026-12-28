@@ -27,7 +27,7 @@ This robot can hurt people and damage itself.
 ## Hardware Reference
 
 Bill of materials / hardware repository:
-- <https://github.com/Virgileboat/lerobot-humanoid-hardware>
+- <https://github.com/huggingface/lerobot-humanoid-hardware>
 
 ## What Is In This Repo
 

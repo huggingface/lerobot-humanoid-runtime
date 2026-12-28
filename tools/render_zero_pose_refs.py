@@ -18,7 +18,7 @@ except ImportError as exc:
     sys.exit(1)
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-MODEL_XML = REPO_ROOT.parent / "lerobot-humanoid-model" / "models" / "bipedal_plateform_no_arms" / "mjcf" / "scene.xml"
+MODEL_XML = REPO_ROOT.parent / "lerobot-humanoid-model" / "models" / "bipedal_platform_no_arms" / "mjcf" / "scene.xml"
 OUT_DIR = REPO_ROOT / "docs" / "calibration_assets" / "zero_refs"
 
 

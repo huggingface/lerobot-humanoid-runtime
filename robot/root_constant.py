@@ -13,7 +13,7 @@ MODEL_DIR = (
     ROBOT_DIR
     / "lerobot-humanoid-model"
     / "models"
-    / "bipedal_plateform_no_arms"
+    / "bipedal_platform_no_arms"
 )
 MODEL_URDF_DIR = MODEL_DIR / "urdf"
 MODEL_URDF_PATH = MODEL_URDF_DIR / "robot.urdf"
